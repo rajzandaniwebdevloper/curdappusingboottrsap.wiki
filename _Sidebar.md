@@ -1,6 +1,7 @@
 ## Sidebar
 
-- **Home**: [Link to Home Page](#)
+- **Home**: #Home
+
 - **Getting Started**: [Link to Getting Started](#)
 - **Customization**: [Link to Customization](#)
 - **Advanced Features**: [Link to Advanced Features](#)
